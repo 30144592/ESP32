@@ -216,3 +216,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# GapPER: keep the device project lib folder (display drivers)
+!gapper/project/lib/
