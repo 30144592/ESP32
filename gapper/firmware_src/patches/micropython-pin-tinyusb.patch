@@ -1,0 +1,14 @@
+diff --git a/ports/esp32/main/idf_component.yml b/ports/esp32/main/idf_component.yml
+index ccbde1f2..8884331f 100644
+--- a/ports/esp32/main/idf_component.yml
++++ b/ports/esp32/main/idf_component.yml
+@@ -5,5 +5,9 @@ dependencies:
+     rules:
+       - if: "target in [esp32s2, esp32s3]"
+     version: "~1.0.0"
++  espressif/tinyusb:
++    rules:
++      - if: "target in [esp32s2, esp32s3]"
++    version: "~0.17.0"
+   idf:
+     version: ">=5.2.0"
